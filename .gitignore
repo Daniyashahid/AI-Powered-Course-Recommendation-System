@@ -1,4 +1,6 @@
 .venv/
+.venu/
+.idea/
 __pycache__/
 *.pyc
 database.db
